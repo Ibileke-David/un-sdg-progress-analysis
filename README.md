@@ -25,5 +25,5 @@ Tracking global progress toward the UN Sustainable Development Goals (SDGs) is c
 
 
 ## Files in This Repo
-*  — Jupyter Notebook containing the Python data cleaning, SQL database setup, and trend analysis code.
-* `[your_report_name.pdf]` — Final written report summarizing methodology and cross-goal findings *(remove this line if you aren't uploading a PDF)*.
+*  SDG Trend Analysis project.ipynb — Jupyter Notebook containing the Python data cleaning, SQL database setup, and trend analysis code.
+
